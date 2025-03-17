@@ -1,0 +1,22 @@
+pkgbase = sapling
+	pkgdesc = Sapling SCM
+	pkgver = 0.2.20241203.120811+a2174689
+	pkgrel = 1
+	url = https://sapling-scm.com/
+	arch = x86_64
+	license = GPL2
+	depends = curl
+	depends = nodejs
+	depends = python310
+	depends = github-cli
+	optdepends = watchman
+	optdepends = github-cli
+	provides = sapling
+	conflicts = sapling
+	conflicts = sapling-scm
+	conflicts = sapling-scm-bin
+	options = !strip
+	source = https://github.com/facebook/sapling/releases/download/0.2.20241203-120811+a2174689/sapling_0.2.20241203-120811+a2174689_amd64.Ubuntu22.04.deb
+	sha256sums = c3a63c46b7d380266085262f8ba0876d95efaa45728c84b5fc44f467134d7bee
+
+pkgname = sapling

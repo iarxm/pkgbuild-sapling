@@ -1,4 +1,4 @@
-# Maintainer: Iarom Madden <mail@iarom.org>
+# Maintainer: Iarom Madden <mail at iarom dot org>
 
 pkgname=sapling
 _ver="0.2.20241203-120811+a2174689"
